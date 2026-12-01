@@ -115,3 +115,4 @@ O slug não muda depois de publicado, e a intenção não se repete.
 | calor-atrapalha-o-sono-temperatura-quarto-dormir | por que o calor atrapalha o sono, que temperatura do quarto as fontes citam e o que ajuda a dormir no calor com segurança | rotina-integrada | 2026-11-30 |  |
 | quanto-calcio-por-dia-fontes-alimentacao | quanto cálcio um adulto precisa por dia e como chegar a essa quantidade com alimentos, com ou sem leite | alimentacao-orcamento | 2026-11-30 |  |
 | quanto-rende-a-poupanca-regra-aniversario-calculo | quanto rende a poupança: a regra da Selic e da TR, a data de aniversário e como calcular o rendimento de um mês e do ano | alimentacao-orcamento | 2026-11-30 |  |
+| consignado-clt-credito-do-trabalhador-como-funciona | como funciona o consignado CLT (Crédito do Trabalhador): margem, juros, garantia do FGTS e o que acontece com o empréstimo na demissão | alimentacao-orcamento | 2026-12-01 |  |
