@@ -117,3 +117,4 @@ O slug não muda depois de publicado, e a intenção não se repete.
 | quanto-rende-a-poupanca-regra-aniversario-calculo | quanto rende a poupança: a regra da Selic e da TR, a data de aniversário e como calcular o rendimento de um mês e do ano | alimentacao-orcamento | 2026-11-30 |  |
 | consignado-clt-credito-do-trabalhador-como-funciona | como funciona o consignado CLT (Crédito do Trabalhador): margem, juros, garantia do FGTS e o que acontece com o empréstimo na demissão | alimentacao-orcamento | 2026-12-01 |  |
 | quantas-series-por-semana-volume-treino-hipertrofia | quantas séries por semana fazer para cada grupo muscular para hipertrofia e força e como contar as séries de exercícios compostos | rotina-integrada | 2026-12-01 |  |
+| seguro-prestamista-obrigatorio-cancelar-emprestimo | o que é o seguro prestamista do empréstimo, se é obrigatório, como pesa no CET e na parcela e como cancelar e pedir devolução do valor pago | alimentacao-orcamento | 2026-12-01 |  |
