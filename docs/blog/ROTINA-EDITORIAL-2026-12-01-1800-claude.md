@@ -25,3 +25,9 @@ Rotina "Blogs SEO — tarde" (Claude, nuvem). Disparo recebido na terça 01/12/2
 - Integrador, após a revisão final: aplicou a nota não bloqueante 1 (Res. CMN 4.881, art. 3º — removida a junção de duas citações; corpo e resposta do FAQ dizem só que os seguros vinculados à operação entram no CET); `blog:check` ok, vitest 149/149 e build ok repetidos; FAQ visível e JSON-LD conferidos com o novo texto.
 - Notas não bloqueantes: Circular 667 citada em reprodução privada; "alinhada à Lei 15.040" × "à luz da" na notícia da SUSEP; `og:image` genérico como nos demais posts.
 - Markdown final: SHA-256 `181e7599a26133990a04685f642d438a8fc19c750488c04a995f6e76ec29ef02`.
+
+## Estado: enviado ao Git — deploy não confirmado (01/12/2026 ~19h10 BRT)
+
+- Commit `04b6752`, push sem force sobre `1bc899d` (fetch antes do push: sem commits de terceiros no intervalo; `blog:check` repetido ok).
+- [CI do commit](https://github.com/HenriPett/ascende/actions/runs/46752954342): job `verify` **passou** (success). Job `Privacidade do Social (RLS com usuários de verdade)` **falhou** — falha preexistente, já registrada nas execuções anteriores; este diff não toca código nem lock. O workflow não está totalmente verde. Status combinado `pending` (sem status do Netlify visível pela API).
+- Verificação pública bloqueada nesta sessão: curl para ascende.site e ascende.netlify.app sem resposta pelo proxy (código 000). **Publicação não confirmada**; promover a "publicado" só após observar `https://ascende.site/blog/seguro-prestamista-obrigatorio-cancelar-emprestimo/`.
