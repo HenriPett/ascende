@@ -118,3 +118,4 @@ O slug não muda depois de publicado, e a intenção não se repete.
 | consignado-clt-credito-do-trabalhador-como-funciona | como funciona o consignado CLT (Crédito do Trabalhador): margem, juros, garantia do FGTS e o que acontece com o empréstimo na demissão | alimentacao-orcamento | 2026-12-01 |  |
 | quantas-series-por-semana-volume-treino-hipertrofia | quantas séries por semana fazer para cada grupo muscular para hipertrofia e força e como contar as séries de exercícios compostos | rotina-integrada | 2026-12-01 |  |
 | seguro-prestamista-obrigatorio-cancelar-emprestimo | o que é o seguro prestamista do empréstimo, se é obrigatório, como pesa no CET e na parcela e como cancelar e pedir devolução do valor pago | alimentacao-orcamento | 2026-12-01 |  |
+| ruido-branco-dormir-barulho-sono | se ruído branco ajuda a dormir, o que a evidência diz sobre ruído rosa e protetor auricular e o que fazer quando o barulho atrapalha o sono | rotina-integrada | 2026-12-02 |  |
